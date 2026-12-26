@@ -1,0 +1,1647 @@
+(footprint "VFBGA153-9.0X7.5X0.8"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(locked yes)
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 2.371271 5.495798 180)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "4a423bd8-b3eb-47b6-bfb9-e7cbd4a26554")
+		(effects
+			(font
+				(size 1.524 1.524)
+				(thickness 0.254)
+			)
+		)
+	)
+	(property "Value" "S40FC004C1B2I00000"
+		(at -7.389588 -5.604002 180)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "d80bb810-94ee-48e8-8f44-78a3c49b4ef8")
+		(effects
+			(font
+				(size 1.524 1.524)
+				(thickness 0.254)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "e7c58261-ad67-4bb9-b01f-814d7d6605e9")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "5efbb702-a6d5-407d-9fed-f82844b27236")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(sheetname "Zynq_PS")
+	(sheetfile "Zynq_PS.kicad_sch")
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -1.25 -0.5)
+		(end -1.25 7)
+		(stroke
+			(width 0.3)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "a4f09f5e-f2c5-482f-abed-ae915af9c62b")
+	)
+	(fp_line
+		(start -0.27075 -0.5)
+		(end -1.25 0.47926)
+		(stroke
+			(width 0.3)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "2d89960d-9718-40bb-a944-ff71097455d7")
+	)
+	(fp_line
+		(start 7.75 -0.5)
+		(end -1.25 -0.5)
+		(stroke
+			(width 0.3)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "be7174d5-ecda-4815-8638-392690e308a9")
+	)
+	(fp_line
+		(start 7.75 -0.5)
+		(end 7.75 7)
+		(stroke
+			(width 0.3)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "81f1d439-f315-4f4f-8c46-554b68e008b1")
+	)
+	(fp_line
+		(start 7.75 7)
+		(end -1.25 7)
+		(stroke
+			(width 0.3)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "1d02a2e4-fa00-488c-b35f-e262da22277b")
+	)
+	(fp_circle
+		(center -1.95 -0.4)
+		(end -1.95 -0.275)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "470446b0-be51-407b-96c5-333ea3561d08")
+	)
+	(fp_poly
+		(pts
+			(xy -0.27075 -0.5) (xy -1.25 0.47926) (xy -1.25 -0.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+		(uuid "da4e4ebd-2492-498f-a212-63bbd256a935")
+	)
+	(fp_line
+		(start -1.25 -0.5)
+		(end -1.25 7)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "User.13")
+		(uuid "8fb3fc16-2481-415c-b3f5-c5338df7ab51")
+	)
+	(fp_line
+		(start 7.75 -0.5)
+		(end -1.25 -0.5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "User.13")
+		(uuid "a9887a54-4790-4a4b-b1ed-5b98e964e253")
+	)
+	(fp_line
+		(start 7.75 -0.5)
+		(end 7.75 7)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "User.13")
+		(uuid "2b9cde9f-c511-4167-801b-e105eb154f4a")
+	)
+	(fp_line
+		(start 7.75 7)
+		(end -1.25 7)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "User.13")
+		(uuid "c072eb33-1e15-4765-9ea2-2d991b46b7ee")
+	)
+	(fp_line
+		(start -1.5 -0.75)
+		(end -1.5 7.25)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "User.15")
+		(uuid "37d712a5-1ca9-44f5-bd3b-f11ff95a88dd")
+	)
+	(fp_line
+		(start 3.25 2.75)
+		(end 3.25 3.75)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "User.15")
+		(uuid "296a5b4e-b0f2-4d80-9cef-fc6fe3143ab7")
+	)
+	(fp_line
+		(start 3.75 3.25)
+		(end 2.75 3.25)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "User.15")
+		(uuid "a2fcd738-3752-4651-8ccf-ff79ce067759")
+	)
+	(fp_line
+		(start 8 -0.75)
+		(end -1.5 -0.75)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "User.15")
+		(uuid "d6159d4f-769b-4c8b-b0ab-1ca5921f5a6d")
+	)
+	(fp_line
+		(start 8 -0.75)
+		(end 8 7.25)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "User.15")
+		(uuid "43822c54-9108-48ed-80a3-377d0609465e")
+	)
+	(fp_line
+		(start 8 7.25)
+		(end -1.5 7.25)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "User.15")
+		(uuid "07f94465-1767-4e2c-b2a4-9dc4e2df1eca")
+	)
+	(pad "A1" smd circle
+		(at 0 0)
+		(size 0.25 0.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.03)
+		(thermal_bridge_angle 90)
+		(uuid "dc097bfe-460f-4e5c-bcf6-7e07926efe50")
+	)
+	(pad "A2" smd circle
+		(at 0.5 0)
+		(size 0.25 0.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.03)
+		(thermal_bridge_angle 90)
+		(uuid "a6f34b7a-b0cd-4882-9a3f-817a288dfe13")
+	)
+	(pad "A3" smd circle
+		(at 1 0)
+		(size 0.25 0.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.03)
+		(thermal_bridge_angle 90)
+		(uuid "66835731-d86c-4a1e-b698-64d0f2a5cfd4")
+	)
+	(pad "A4" smd circle
+		(at 1.5 0)
+		(size 0.25 0.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.03)
+		(thermal_bridge_angle 90)
+		(uuid "65f76e4d-1c5a-4da8-bfbb-564c50cfdc50")
+	)
+	(pad "A5" smd circle
+		(at 2 0)
+		(size 0.25 0.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.03)
+		(thermal_bridge_angle 90)
+		(uuid "90edecd1-d19b-42bc-b967-be52af5106d6")
+	)
+	(pad "A6" smd circle
+		(at 2.5 0)
+		(size 0.25 0.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.03)
+		(thermal_bridge_angle 90)
+		(uuid "6c84f2b2-65fe-4bbc-a2c9-0411112d1554")
+	)
+	(pad "A7" smd circle
+		(at 3 0)
+		(size 0.25 0.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.03)
+		(thermal_bridge_angle 90)
+		(uuid "b9c0d9ff-de54-47c5-83bc-aebb68a7e2f6")
+	)
+	(pad "A8" smd circle
+		(at 3.5 0)
+		(size 0.25 0.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.03)
+		(thermal_bridge_angle 90)
+		(uuid "5d2873cb-cfa0-4e81-b5b7-ea35f5e88e8e")
+	)
+	(pad "A9" smd circle
+		(at 4 0)
+		(size 0.25 0.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.03)
+		(thermal_bridge_angle 90)
+		(uuid "f006731e-9f28-48ba-895b-35a6b693b252")
+	)
+	(pad "A10" smd circle
+		(at 4.5 0)
+		(size 0.25 0.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.03)
+		(thermal_bridge_angle 90)
+		(uuid "68de1366-77a9-49d2-9d40-4f955175ae13")
+	)
+	(pad "A11" smd circle
+		(at 5 0)
+		(size 0.25 0.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.03)
+		(thermal_bridge_angle 90)
+		(uuid "68b08fca-25cd-4fa4-beac-9d5cc983484c")
+	)
+	(pad "A12" smd circle
+		(at 5.5 0)
+		(size 0.25 0.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.03)
+		(thermal_bridge_angle 90)
+		(uuid "7274e263-2ed9-444a-92bf-985f2bad0d87")
+	)
+	(pad "A13" smd circle
+		(at 6 0)
+		(size 0.25 0.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.03)
+		(thermal_bridge_angle 90)
+		(uuid "c155d876-dd7f-45d0-9d75-2e73bfa7c00d")
+	)
+	(pad "A14" smd circle
+		(at 6.5 0)
+		(size 0.25 0.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.03)
+		(thermal_bridge_angle 90)
+		(uuid "ab37be4d-675e-4431-99f4-faa72f4197e9")
+	)
+	(pad "B1" smd circle
+		(at 0 0.5)
+		(size 0.25 0.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.03)
+		(thermal_bridge_angle 90)
+		(uuid "cf4eb52a-c849-4641-be36-8b86fa2ccc5f")
+	)
+	(pad "B2" smd circle
+		(at 0.5 0.5)
+		(size 0.25 0.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.03)
+		(thermal_bridge_angle 90)
+		(uuid "b5386b44-ecab-4fc0-9513-c6083e8c574f")
+	)
+	(pad "B3" smd circle
+		(at 1 0.5)
+		(size 0.25 0.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.03)
+		(thermal_bridge_angle 90)
+		(uuid "ab0c0923-9b90-418e-b406-7a159e08734c")
+	)
+	(pad "B4" smd circle
+		(at 1.5 0.5)
+		(size 0.25 0.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.03)
+		(thermal_bridge_angle 90)
+		(uuid "75809f29-2953-4878-8257-48b5e0d36714")
+	)
+	(pad "B5" smd circle
+		(at 2 0.5)
+		(size 0.25 0.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.03)
+		(thermal_bridge_angle 90)
+		(uuid "4da48056-a71c-4c66-832d-9d8bb33577d0")
+	)
+	(pad "B6" smd circle
+		(at 2.5 0.5)
+		(size 0.25 0.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.03)
+		(thermal_bridge_angle 90)
+		(uuid "6dc6b665-8de0-4fe7-a5fb-d525bf110c8b")
+	)
+	(pad "B7" smd circle
+		(at 3 0.5)
+		(size 0.25 0.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.03)
+		(thermal_bridge_angle 90)
+		(uuid "e9248164-675c-49bd-8020-d4a09aa74fd5")
+	)
+	(pad "B8" smd circle
+		(at 3.5 0.5)
+		(size 0.25 0.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.03)
+		(thermal_bridge_angle 90)
+		(uuid "076faecb-43f9-4f7b-b4e7-170dbb4fc248")
+	)
+	(pad "B9" smd circle
+		(at 4 0.5)
+		(size 0.25 0.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.03)
+		(thermal_bridge_angle 90)
+		(uuid "c7fbd098-e56c-4f86-9291-609b926819fe")
+	)
+	(pad "B10" smd circle
+		(at 4.5 0.5)
+		(size 0.25 0.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.03)
+		(thermal_bridge_angle 90)
+		(uuid "de8227d8-169e-44cb-b734-7c7488b536da")
+	)
+	(pad "B11" smd circle
+		(at 5 0.5)
+		(size 0.25 0.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.03)
+		(thermal_bridge_angle 90)
+		(uuid "a5eb12ff-67da-4937-ad2a-91383e5efc86")
+	)
+	(pad "B12" smd circle
+		(at 5.5 0.5)
+		(size 0.25 0.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.03)
+		(thermal_bridge_angle 90)
+		(uuid "c9bd2d9f-bed6-4130-81e4-4a6f535b2152")
+	)
+	(pad "B13" smd circle
+		(at 6 0.5)
+		(size 0.25 0.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.03)
+		(thermal_bridge_angle 90)
+		(uuid "ad95740e-27f7-4c26-b22f-cc06c30e7f7a")
+	)
+	(pad "B14" smd circle
+		(at 6.5 0.5)
+		(size 0.25 0.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.03)
+		(thermal_bridge_angle 90)
+		(uuid "0704deca-a803-4f7a-b495-e9da57525854")
+	)
+	(pad "C1" smd circle
+		(at 0 1)
+		(size 0.25 0.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.03)
+		(thermal_bridge_angle 90)
+		(uuid "fc36572c-c5ad-4e74-82dd-82317280df33")
+	)
+	(pad "C2" smd circle
+		(at 0.5 1)
+		(size 0.25 0.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.03)
+		(thermal_bridge_angle 90)
+		(uuid "33528d2b-58c1-4958-823d-a596b2a0e956")
+	)
+	(pad "C3" smd circle
+		(at 1 1)
+		(size 0.25 0.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.03)
+		(thermal_bridge_angle 90)
+		(uuid "640ce8cf-c1d5-4ae1-a22a-5dfa312ca6e9")
+	)
+	(pad "C4" smd circle
+		(at 1.5 1)
+		(size 0.25 0.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.03)
+		(thermal_bridge_angle 90)
+		(uuid "ab30141c-44fb-48f9-b64c-05402e594738")
+	)
+	(pad "C5" smd circle
+		(at 2 1)
+		(size 0.25 0.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.03)
+		(thermal_bridge_angle 90)
+		(uuid "11dfe28b-a386-4c19-8fed-3b8647dc23dc")
+	)
+	(pad "C6" smd circle
+		(at 2.5 1)
+		(size 0.25 0.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.03)
+		(thermal_bridge_angle 90)
+		(uuid "f35aad3a-7888-4867-b4cc-cd1700ef77ef")
+	)
+	(pad "C7" smd circle
+		(at 3 1)
+		(size 0.25 0.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.03)
+		(thermal_bridge_angle 90)
+		(uuid "d33fe97f-6ca3-49a0-9b86-1252ae527a85")
+	)
+	(pad "C8" smd circle
+		(at 3.5 1)
+		(size 0.25 0.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.03)
+		(thermal_bridge_angle 90)
+		(uuid "6aaee904-9eea-4c1c-a0e3-8fdf714cb146")
+	)
+	(pad "C9" smd circle
+		(at 4 1)
+		(size 0.25 0.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.03)
+		(thermal_bridge_angle 90)
+		(uuid "d1ea729e-2e7d-40c8-b980-c52bc6482971")
+	)
+	(pad "C10" smd circle
+		(at 4.5 1)
+		(size 0.25 0.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.03)
+		(thermal_bridge_angle 90)
+		(uuid "ac050049-a8fe-4147-ab7c-fa4065d95659")
+	)
+	(pad "C11" smd circle
+		(at 5 1)
+		(size 0.25 0.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.03)
+		(thermal_bridge_angle 90)
+		(uuid "be39285d-9827-49e1-aab6-86c4da48a131")
+	)
+	(pad "C12" smd circle
+		(at 5.5 1)
+		(size 0.25 0.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.03)
+		(thermal_bridge_angle 90)
+		(uuid "406a95f2-7745-4f8f-915d-4291a2193237")
+	)
+	(pad "C13" smd circle
+		(at 6 1)
+		(size 0.25 0.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.03)
+		(thermal_bridge_angle 90)
+		(uuid "34f02db4-e9cf-4a0b-bf9d-778e1d946580")
+	)
+	(pad "C14" smd circle
+		(at 6.5 1)
+		(size 0.25 0.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.03)
+		(thermal_bridge_angle 90)
+		(uuid "a426bfbb-ec9a-4169-a714-523bd274cbb1")
+	)
+	(pad "D1" smd circle
+		(at 0 1.5)
+		(size 0.25 0.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.03)
+		(thermal_bridge_angle 90)
+		(uuid "948b3498-8151-4b36-8dc6-e245bbf6db1b")
+	)
+	(pad "D2" smd circle
+		(at 0.5 1.5)
+		(size 0.25 0.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.03)
+		(thermal_bridge_angle 90)
+		(uuid "6793b2b8-4787-4bb5-8d59-53be2dc53d84")
+	)
+	(pad "D3" smd circle
+		(at 1 1.5)
+		(size 0.25 0.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.03)
+		(thermal_bridge_angle 90)
+		(uuid "2f54a7e2-8c0f-448a-9b9c-8597372616bc")
+	)
+	(pad "D4" smd circle
+		(at 1.5 1.5)
+		(size 0.25 0.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.03)
+		(thermal_bridge_angle 90)
+		(uuid "bb31845c-f1ae-41a0-be85-4f27d0fea2a9")
+	)
+	(pad "D12" smd circle
+		(at 5.5 1.5)
+		(size 0.25 0.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.03)
+		(thermal_bridge_angle 90)
+		(uuid "d5d1c43e-8763-465d-9593-ca7d88ea4daa")
+	)
+	(pad "D13" smd circle
+		(at 6 1.5)
+		(size 0.25 0.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.03)
+		(thermal_bridge_angle 90)
+		(uuid "32433cde-7fb6-47e9-a9ce-e51d1fc9b63c")
+	)
+	(pad "D14" smd circle
+		(at 6.5 1.5)
+		(size 0.25 0.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.03)
+		(thermal_bridge_angle 90)
+		(uuid "d373c8f5-084b-470c-8524-0d72ab792c69")
+	)
+	(pad "E1" smd circle
+		(at 0 2)
+		(size 0.25 0.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.03)
+		(thermal_bridge_angle 90)
+		(uuid "ff6af0ab-ef99-4522-9313-bfe6b4bfd5d4")
+	)
+	(pad "E2" smd circle
+		(at 0.5 2)
+		(size 0.25 0.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.03)
+		(thermal_bridge_angle 90)
+		(uuid "98ff384b-868e-4181-b4e4-5192df3dd672")
+	)
+	(pad "E3" smd circle
+		(at 1 2)
+		(size 0.25 0.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.03)
+		(thermal_bridge_angle 90)
+		(uuid "20ff3015-de47-4445-82e8-4e3cafe930d8")
+	)
+	(pad "E5" smd circle
+		(at 2 2)
+		(size 0.25 0.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.03)
+		(thermal_bridge_angle 90)
+		(uuid "8c7a1e3c-647f-4713-bb36-fab0447d344b")
+	)
+	(pad "E6" smd circle
+		(at 2.5 2)
+		(size 0.25 0.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.03)
+		(thermal_bridge_angle 90)
+		(uuid "d8a05ce1-94a8-40ec-b820-598671880c31")
+	)
+	(pad "E7" smd circle
+		(at 3 2)
+		(size 0.25 0.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.03)
+		(thermal_bridge_angle 90)
+		(uuid "c1dbe482-6fa1-4391-bf1c-27f61b4c71d0")
+	)
+	(pad "E8" smd circle
+		(at 3.5 2)
+		(size 0.25 0.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.03)
+		(thermal_bridge_angle 90)
+		(uuid "e8c69e4b-ebe8-4c4b-8c9b-ae0eee47e92d")
+	)
+	(pad "E9" smd circle
+		(at 4 2)
+		(size 0.25 0.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.03)
+		(thermal_bridge_angle 90)
+		(uuid "51aa9998-6553-45ad-894a-aab92e30d836")
+	)
+	(pad "E10" smd circle
+		(at 4.5 2)
+		(size 0.25 0.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.03)
+		(thermal_bridge_angle 90)
+		(uuid "3d922565-e154-4136-87b0-3b0dd1ce15de")
+	)
+	(pad "E12" smd circle
+		(at 5.5 2)
+		(size 0.25 0.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.03)
+		(thermal_bridge_angle 90)
+		(uuid "02603c58-0634-41e2-8fdc-e84a0d1ba3d8")
+	)
+	(pad "E13" smd circle
+		(at 6 2)
+		(size 0.25 0.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.03)
+		(thermal_bridge_angle 90)
+		(uuid "f66e1120-ca93-431d-8044-b0370dd151a0")
+	)
+	(pad "E14" smd circle
+		(at 6.5 2)
+		(size 0.25 0.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.03)
+		(thermal_bridge_angle 90)
+		(uuid "d44974ff-935c-4f58-bc23-3f9b04a8787e")
+	)
+	(pad "F1" smd circle
+		(at 0 2.5)
+		(size 0.25 0.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.03)
+		(thermal_bridge_angle 90)
+		(uuid "b5f14ad7-34d6-4a54-a136-2ed7be93c55e")
+	)
+	(pad "F2" smd circle
+		(at 0.5 2.5)
+		(size 0.25 0.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.03)
+		(thermal_bridge_angle 90)
+		(uuid "5edf65dc-07ea-4236-aa25-a83ba03dd162")
+	)
+	(pad "F3" smd circle
+		(at 1 2.5)
+		(size 0.25 0.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.03)
+		(thermal_bridge_angle 90)
+		(uuid "7bb31a56-d70d-4ba5-a91c-03e7acb9f7ae")
+	)
+	(pad "F5" smd circle
+		(at 2 2.5)
+		(size 0.25 0.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.03)
+		(thermal_bridge_angle 90)
+		(uuid "2a7d1757-c921-4ccc-b616-ba6ed3a36ba1")
+	)
+	(pad "F10" smd circle
+		(at 4.5 2.5)
+		(size 0.25 0.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.03)
+		(thermal_bridge_angle 90)
+		(uuid "6c5331e2-e89f-482c-b6b6-6145d527a051")
+	)
+	(pad "F12" smd circle
+		(at 5.5 2.5)
+		(size 0.25 0.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.03)
+		(thermal_bridge_angle 90)
+		(uuid "ccc8410d-a308-4777-8a5a-4530f85356ce")
+	)
+	(pad "F13" smd circle
+		(at 6 2.5)
+		(size 0.25 0.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.03)
+		(thermal_bridge_angle 90)
+		(uuid "a32f81ca-6cdb-4a1c-9d05-baa82363f54b")
+	)
+	(pad "F14" smd circle
+		(at 6.5 2.5)
+		(size 0.25 0.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.03)
+		(thermal_bridge_angle 90)
+		(uuid "156cd0fc-8c8a-43f7-85c0-163cf11b9fc9")
+	)
+	(pad "G1" smd circle
+		(at 0 3)
+		(size 0.25 0.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.03)
+		(thermal_bridge_angle 90)
+		(uuid "0921ec61-d47d-404d-ae42-7bb624829314")
+	)
+	(pad "G2" smd circle
+		(at 0.5 3)
+		(size 0.25 0.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.03)
+		(thermal_bridge_angle 90)
+		(uuid "e88148e3-88bb-4fc4-8533-e23d4f60dc4d")
+	)
+	(pad "G3" smd circle
+		(at 1 3)
+		(size 0.25 0.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.03)
+		(thermal_bridge_angle 90)
+		(uuid "f95ab5f5-0fc7-4594-82f7-1e1bbcb81897")
+	)
+	(pad "G5" smd circle
+		(at 2 3)
+		(size 0.25 0.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.03)
+		(thermal_bridge_angle 90)
+		(uuid "412b9a44-df7b-4fae-8009-e3dda73a690b")
+	)
+	(pad "G10" smd circle
+		(at 4.5 3)
+		(size 0.25 0.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.03)
+		(thermal_bridge_angle 90)
+		(uuid "ef010375-61f7-4451-916c-4f3458563133")
+	)
+	(pad "G12" smd circle
+		(at 5.5 3)
+		(size 0.25 0.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.03)
+		(thermal_bridge_angle 90)
+		(uuid "e3486046-6bc0-43f9-b2dc-ea8c9a93d3dc")
+	)
+	(pad "G13" smd circle
+		(at 6 3)
+		(size 0.25 0.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.03)
+		(thermal_bridge_angle 90)
+		(uuid "fffbb740-f344-4436-a969-7fdbb9b18b0b")
+	)
+	(pad "G14" smd circle
+		(at 6.5 3)
+		(size 0.25 0.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.03)
+		(thermal_bridge_angle 90)
+		(uuid "9ab8468d-2cba-4831-82fa-975b9b66ff35")
+	)
+	(pad "H1" smd circle
+		(at 0 3.5)
+		(size 0.25 0.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.03)
+		(thermal_bridge_angle 90)
+		(uuid "8edc6b6a-708f-412c-b006-d9469d58b7e3")
+	)
+	(pad "H2" smd circle
+		(at 0.5 3.5)
+		(size 0.25 0.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.03)
+		(thermal_bridge_angle 90)
+		(uuid "82e0a4da-06d0-40ac-849a-3d1635c08eb6")
+	)
+	(pad "H3" smd circle
+		(at 1 3.5)
+		(size 0.25 0.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.03)
+		(thermal_bridge_angle 90)
+		(uuid "d1e9eec2-91b1-407e-9c61-2221b166baf6")
+	)
+	(pad "H5" smd circle
+		(at 2 3.5)
+		(size 0.25 0.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.03)
+		(thermal_bridge_angle 90)
+		(uuid "fc2b3af5-5ac3-47cd-8b29-06b647a9725c")
+	)
+	(pad "H10" smd circle
+		(at 4.5 3.5)
+		(size 0.25 0.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.03)
+		(thermal_bridge_angle 90)
+		(uuid "075cad45-8584-4899-9a0d-1f2ab9c6a3da")
+	)
+	(pad "H12" smd circle
+		(at 5.5 3.5)
+		(size 0.25 0.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.03)
+		(thermal_bridge_angle 90)
+		(uuid "b21dcf6b-5516-42c8-bb28-b213d45b2c34")
+	)
+	(pad "H13" smd circle
+		(at 6 3.5)
+		(size 0.25 0.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.03)
+		(thermal_bridge_angle 90)
+		(uuid "16dd2db3-c878-4b26-939e-fce915cbc909")
+	)
+	(pad "H14" smd circle
+		(at 6.5 3.5)
+		(size 0.25 0.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.03)
+		(thermal_bridge_angle 90)
+		(uuid "b743b198-bd8a-45b2-8c8a-710b0917aec9")
+	)
+	(pad "J1" smd circle
+		(at 0 4)
+		(size 0.25 0.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.03)
+		(thermal_bridge_angle 90)
+		(uuid "ae3f099b-d23a-4b84-91be-dd29bf27bed9")
+	)
+	(pad "J2" smd circle
+		(at 0.5 4)
+		(size 0.25 0.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.03)
+		(thermal_bridge_angle 90)
+		(uuid "79d83eb3-71d6-4cc8-a35f-ddc56b4d657a")
+	)
+	(pad "J3" smd circle
+		(at 1 4)
+		(size 0.25 0.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.03)
+		(thermal_bridge_angle 90)
+		(uuid "82e16109-49b0-44aa-9b98-add2c376d172")
+	)
+	(pad "J5" smd circle
+		(at 2 4)
+		(size 0.25 0.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.03)
+		(thermal_bridge_angle 90)
+		(uuid "702010fb-f844-4f02-b43b-f0f2eb3faff0")
+	)
+	(pad "J10" smd circle
+		(at 4.5 4)
+		(size 0.25 0.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.03)
+		(thermal_bridge_angle 90)
+		(uuid "2df784db-84c8-4a0f-82d0-55e895a937cf")
+	)
+	(pad "J12" smd circle
+		(at 5.5 4)
+		(size 0.25 0.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.03)
+		(thermal_bridge_angle 90)
+		(uuid "5fa1f334-1912-4062-8425-727de04ea9dd")
+	)
+	(pad "J13" smd circle
+		(at 6 4)
+		(size 0.25 0.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.03)
+		(thermal_bridge_angle 90)
+		(uuid "07f47e75-2913-4211-bacb-e7eeea7d8d67")
+	)
+	(pad "J14" smd circle
+		(at 6.5 4)
+		(size 0.25 0.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.03)
+		(thermal_bridge_angle 90)
+		(uuid "37d4dcd2-0f02-4327-88f8-5861debc536c")
+	)
+	(pad "K1" smd circle
+		(at 0 4.5)
+		(size 0.25 0.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.03)
+		(thermal_bridge_angle 90)
+		(uuid "0615525b-a8f7-4595-b123-60f36e77d65e")
+	)
+	(pad "K2" smd circle
+		(at 0.5 4.5)
+		(size 0.25 0.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.03)
+		(thermal_bridge_angle 90)
+		(uuid "d69c76e0-1fe6-4bce-82fc-7ff6462d6498")
+	)
+	(pad "K3" smd circle
+		(at 1 4.5)
+		(size 0.25 0.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.03)
+		(thermal_bridge_angle 90)
+		(uuid "6aef61a8-50d1-491a-bb7e-d3eb801c65cf")
+	)
+	(pad "K5" smd circle
+		(at 2 4.5)
+		(size 0.25 0.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.03)
+		(thermal_bridge_angle 90)
+		(uuid "d78c357f-6b2b-4180-9bd0-e1a19ea0da23")
+	)
+	(pad "K6" smd circle
+		(at 2.5 4.5)
+		(size 0.25 0.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.03)
+		(thermal_bridge_angle 90)
+		(uuid "3ee6cb03-c760-41a7-a98c-b9d3fe7965ee")
+	)
+	(pad "K7" smd circle
+		(at 3 4.5)
+		(size 0.25 0.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.03)
+		(thermal_bridge_angle 90)
+		(uuid "60fd36f8-cd3a-400a-a157-f44497b8fc2c")
+	)
+	(pad "K8" smd circle
+		(at 3.5 4.5)
+		(size 0.25 0.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.03)
+		(thermal_bridge_angle 90)
+		(uuid "dc7cba8f-87e1-471d-933a-24ded21b5dcf")
+	)
+	(pad "K9" smd circle
+		(at 4 4.5)
+		(size 0.25 0.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.03)
+		(thermal_bridge_angle 90)
+		(uuid "d6b2df51-3de7-4345-a940-f5ce22014ea5")
+	)
+	(pad "K10" smd circle
+		(at 4.5 4.5)
+		(size 0.25 0.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.03)
+		(thermal_bridge_angle 90)
+		(uuid "4af740dc-c862-4dec-88c1-c03e29d63151")
+	)
+	(pad "K12" smd circle
+		(at 5.5 4.5)
+		(size 0.25 0.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.03)
+		(thermal_bridge_angle 90)
+		(uuid "42f94b24-fdcf-4f0e-9247-4a9d61092421")
+	)
+	(pad "K13" smd circle
+		(at 6 4.5)
+		(size 0.25 0.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.03)
+		(thermal_bridge_angle 90)
+		(uuid "9d6cd895-b837-4814-a0db-d780c9e6f5ac")
+	)
+	(pad "K14" smd circle
+		(at 6.5 4.5)
+		(size 0.25 0.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.03)
+		(thermal_bridge_angle 90)
+		(uuid "486a3cc8-aa6a-4961-b10e-bda0a49e282b")
+	)
+	(pad "L1" smd circle
+		(at 0 5)
+		(size 0.25 0.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.03)
+		(thermal_bridge_angle 90)
+		(uuid "9757af7b-1a2b-4aab-bfb4-9848e7ae46ef")
+	)
+	(pad "L2" smd circle
+		(at 0.5 5)
+		(size 0.25 0.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.03)
+		(thermal_bridge_angle 90)
+		(uuid "135b78cb-1d16-432c-acb1-712d709951cf")
+	)
+	(pad "L3" smd circle
+		(at 1 5)
+		(size 0.25 0.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.03)
+		(thermal_bridge_angle 90)
+		(uuid "5dabef3e-ecc0-4009-930a-c6d133100991")
+	)
+	(pad "L12" smd circle
+		(at 5.5 5)
+		(size 0.25 0.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.03)
+		(thermal_bridge_angle 90)
+		(uuid "fb0aa7d4-a536-4cdc-a26f-6dc5b1f51be3")
+	)
+	(pad "L13" smd circle
+		(at 6 5)
+		(size 0.25 0.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.03)
+		(thermal_bridge_angle 90)
+		(uuid "b74f4545-5040-4673-bdf2-d3b5a5911bc5")
+	)
+	(pad "L14" smd circle
+		(at 6.5 5)
+		(size 0.25 0.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.03)
+		(thermal_bridge_angle 90)
+		(uuid "66d1ae87-fd12-406d-b6e4-bdb041ab2840")
+	)
+	(pad "M1" smd circle
+		(at 0 5.5)
+		(size 0.25 0.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.03)
+		(thermal_bridge_angle 90)
+		(uuid "2e62825f-61a1-49fe-a73e-94cd245189a0")
+	)
+	(pad "M2" smd circle
+		(at 0.5 5.5)
+		(size 0.25 0.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.03)
+		(thermal_bridge_angle 90)
+		(uuid "3452022d-d70b-4188-a44e-bc43d02c9f44")
+	)
+	(pad "M3" smd circle
+		(at 1 5.5)
+		(size 0.25 0.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.03)
+		(thermal_bridge_angle 90)
+		(uuid "bdb462bb-0bfe-4253-aef7-4ac08e21b2e8")
+	)
+	(pad "M4" smd circle
+		(at 1.5 5.5)
+		(size 0.25 0.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.03)
+		(thermal_bridge_angle 90)
+		(uuid "cbf1c394-a64a-47bd-9f7d-31881bbc643b")
+	)
+	(pad "M5" smd circle
+		(at 2 5.5)
+		(size 0.25 0.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.03)
+		(thermal_bridge_angle 90)
+		(uuid "61e9af28-29a7-40f9-be43-a8f2a0fe0e0a")
+	)
+	(pad "M6" smd circle
+		(at 2.5 5.5)
+		(size 0.25 0.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.03)
+		(thermal_bridge_angle 90)
+		(uuid "c40d6098-20fc-4265-ad43-5680a826ec7a")
+	)
+	(pad "M7" smd circle
+		(at 3 5.5)
+		(size 0.25 0.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.03)
+		(thermal_bridge_angle 90)
+		(uuid "9e12965a-3d54-4c62-916b-33649ff29671")
+	)
+	(pad "M8" smd circle
+		(at 3.5 5.5)
+		(size 0.25 0.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.03)
+		(thermal_bridge_angle 90)
+		(uuid "a3b9c0ef-3d43-479e-8661-3e444ecc8996")
+	)
+	(pad "M9" smd circle
+		(at 4 5.5)
+		(size 0.25 0.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.03)
+		(thermal_bridge_angle 90)
+		(uuid "4e899067-12f2-4f62-9755-619bfb74d426")
+	)
+	(pad "M10" smd circle
+		(at 4.5 5.5)
+		(size 0.25 0.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.03)
+		(thermal_bridge_angle 90)
+		(uuid "ad23c888-293e-4ac1-a6b1-f286487964ac")
+	)
+	(pad "M11" smd circle
+		(at 5 5.5)
+		(size 0.25 0.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.03)
+		(thermal_bridge_angle 90)
+		(uuid "1b4caf02-fcc5-4a78-94ca-1e06189c3a06")
+	)
+	(pad "M12" smd circle
+		(at 5.5 5.5)
+		(size 0.25 0.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.03)
+		(thermal_bridge_angle 90)
+		(uuid "fe139b61-25c7-4718-aa83-f1e0a425ded9")
+	)
+	(pad "M13" smd circle
+		(at 6 5.5)
+		(size 0.25 0.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.03)
+		(thermal_bridge_angle 90)
+		(uuid "4c232866-b239-4f00-940d-bd1f14d23da0")
+	)
+	(pad "M14" smd circle
+		(at 6.5 5.5)
+		(size 0.25 0.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.03)
+		(thermal_bridge_angle 90)
+		(uuid "846c9108-d82d-460d-a348-92614c44b3b2")
+	)
+	(pad "N1" smd circle
+		(at 0 6)
+		(size 0.25 0.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.03)
+		(thermal_bridge_angle 90)
+		(uuid "e9414c01-3b9c-4a42-9b57-c1b50d3649d8")
+	)
+	(pad "N2" smd circle
+		(at 0.5 6)
+		(size 0.25 0.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.03)
+		(thermal_bridge_angle 90)
+		(uuid "a053977d-1b8e-47b2-b847-95b41aa48fe8")
+	)
+	(pad "N3" smd circle
+		(at 1 6)
+		(size 0.25 0.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.03)
+		(thermal_bridge_angle 90)
+		(uuid "1255c1fd-a09b-4559-96e6-6be53c79b550")
+	)
+	(pad "N4" smd circle
+		(at 1.5 6)
+		(size 0.25 0.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.03)
+		(thermal_bridge_angle 90)
+		(uuid "019ae7b2-efdd-41ea-9e61-614b9b30c099")
+	)
+	(pad "N5" smd circle
+		(at 2 6)
+		(size 0.25 0.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.03)
+		(thermal_bridge_angle 90)
+		(uuid "0c7d6f0a-637a-42b9-b848-f5493c58f973")
+	)
+	(pad "N6" smd circle
+		(at 2.5 6)
+		(size 0.25 0.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.03)
+		(thermal_bridge_angle 90)
+		(uuid "319f4b29-390f-4bb0-936d-7d73d7152a45")
+	)
+	(pad "N7" smd circle
+		(at 3 6)
+		(size 0.25 0.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.03)
+		(thermal_bridge_angle 90)
+		(uuid "62b48b1f-0423-4cb6-9ac1-b3e2e6dc7fc7")
+	)
+	(pad "N8" smd circle
+		(at 3.5 6)
+		(size 0.25 0.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.03)
+		(thermal_bridge_angle 90)
+		(uuid "d438901a-5fe5-4e3d-beb4-95d151acb7f8")
+	)
+	(pad "N9" smd circle
+		(at 4 6)
+		(size 0.25 0.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.03)
+		(thermal_bridge_angle 90)
+		(uuid "f91556ef-2782-45c7-99c8-9569421298e2")
+	)
+	(pad "N10" smd circle
+		(at 4.5 6)
+		(size 0.25 0.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.03)
+		(thermal_bridge_angle 90)
+		(uuid "d1bea3c2-3ee5-4439-98f5-e726078cd7a2")
+	)
+	(pad "N11" smd circle
+		(at 5 6)
+		(size 0.25 0.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.03)
+		(thermal_bridge_angle 90)
+		(uuid "36888e12-a67a-4127-8b53-3ea82312da8f")
+	)
+	(pad "N12" smd circle
+		(at 5.5 6)
+		(size 0.25 0.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.03)
+		(thermal_bridge_angle 90)
+		(uuid "507e9702-c9e9-4fe3-8c3e-016b15c18a43")
+	)
+	(pad "N13" smd circle
+		(at 6 6)
+		(size 0.25 0.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.03)
+		(thermal_bridge_angle 90)
+		(uuid "1a833205-158e-402b-a2a7-3ba74e28027d")
+	)
+	(pad "N14" smd circle
+		(at 6.5 6)
+		(size 0.25 0.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.03)
+		(thermal_bridge_angle 90)
+		(uuid "d34cbb2c-75b6-42d9-8f95-a93043ec9e03")
+	)
+	(pad "P1" smd circle
+		(at 0 6.5)
+		(size 0.25 0.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.03)
+		(thermal_bridge_angle 90)
+		(uuid "0e2129e1-8d0c-4abc-a5c6-28dbe88485a7")
+	)
+	(pad "P2" smd circle
+		(at 0.5 6.5)
+		(size 0.25 0.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.03)
+		(thermal_bridge_angle 90)
+		(uuid "50b36a16-2e1b-42bc-9ddf-ad7e220b6738")
+	)
+	(pad "P3" smd circle
+		(at 1 6.5)
+		(size 0.25 0.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.03)
+		(thermal_bridge_angle 90)
+		(uuid "cb3addb2-382e-4290-a798-2551938b47db")
+	)
+	(pad "P4" smd circle
+		(at 1.5 6.5)
+		(size 0.25 0.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.03)
+		(thermal_bridge_angle 90)
+		(uuid "d2751059-f5ee-4bd7-94ad-9dc50e2d6191")
+	)
+	(pad "P5" smd circle
+		(at 2 6.5)
+		(size 0.25 0.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.03)
+		(thermal_bridge_angle 90)
+		(uuid "df0487ad-be9c-450c-b0c6-249e4bdfd79e")
+	)
+	(pad "P6" smd circle
+		(at 2.5 6.5)
+		(size 0.25 0.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.03)
+		(thermal_bridge_angle 90)
+		(uuid "23c7b26f-831d-4921-8fa0-13d6e73d7e66")
+	)
+	(pad "P7" smd circle
+		(at 3 6.5)
+		(size 0.25 0.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.03)
+		(thermal_bridge_angle 90)
+		(uuid "275ca07e-a567-4685-a04f-11bf3b884050")
+	)
+	(pad "P8" smd circle
+		(at 3.5 6.5)
+		(size 0.25 0.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.03)
+		(thermal_bridge_angle 90)
+		(uuid "f74eef09-8b2c-4972-80ed-bfc994688a85")
+	)
+	(pad "P9" smd circle
+		(at 4 6.5)
+		(size 0.25 0.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.03)
+		(thermal_bridge_angle 90)
+		(uuid "3c4619d7-6568-4a3d-84ba-f410157e47ba")
+	)
+	(pad "P10" smd circle
+		(at 4.5 6.5)
+		(size 0.25 0.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.03)
+		(thermal_bridge_angle 90)
+		(uuid "a9e853b7-dc08-44dd-8d9a-5f9447bfe73a")
+	)
+	(pad "P11" smd circle
+		(at 5 6.5)
+		(size 0.25 0.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.03)
+		(thermal_bridge_angle 90)
+		(uuid "5071c5c5-f55b-422d-a8a7-3fca0450a6e5")
+	)
+	(pad "P12" smd circle
+		(at 5.5 6.5)
+		(size 0.25 0.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.03)
+		(thermal_bridge_angle 90)
+		(uuid "479d1d1c-5781-489e-a1d7-b2ccdc7f359b")
+	)
+	(pad "P13" smd circle
+		(at 6 6.5)
+		(size 0.25 0.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.03)
+		(thermal_bridge_angle 90)
+		(uuid "9e256a92-97cb-4067-8924-17ae8880a326")
+	)
+	(pad "P14" smd circle
+		(at 6.5 6.5)
+		(size 0.25 0.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.03)
+		(thermal_bridge_angle 90)
+		(uuid "e6a18e0d-4aba-443e-9fc9-6c3e16c8861f")
+	)
+	(embedded_fonts no)
+	(embedded_files
+		(file
+			(name "VFBGA153-9.0x7.5x0.8.step")
+			(type model)
+			(data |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|
+			)
+			(checksum "4EEF6C9CD838FF37E233019179F246F1")
+		)
+	)
+	(model "kicad-embed://VFBGA153-9.0x7.5x0.8.step"
+		(offset
+			(xyz 3.25 -3.25 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -0 -0 0)
+		)
+	)
+)

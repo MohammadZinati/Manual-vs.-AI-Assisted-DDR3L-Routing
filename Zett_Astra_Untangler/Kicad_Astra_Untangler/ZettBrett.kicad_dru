@@ -1,0 +1,56 @@
+(version 1)
+# ZettBrett DDR3L / KiCad 10.0.8. PCB pad endpoints, never the termination.
+# Group spread is a conservative target, NOT DQS/CK midpoint sign-off.
+# Use ddr3l_timing_check.py for exact checks and both clock taps.
+# Length and via_count minima are nonrestrictive membership anchors for
+# the 10.0.8 matched-length provider; preserve order. No impedance changes.
+# Delay rules need calibrated tuning profiles and per-pin package delay.
+(rule "DDR_ACC_U700"
+  (condition "(A.NetName == 'DDR_A0' && A.fromTo('U200-N2', 'U700-N3')) || (A.NetName == 'DDR_A1' && A.fromTo('U200-K2', 'U700-P7')) || (A.NetName == 'DDR_A10' && A.fromTo('U200-F5', 'U700-L7')) || (A.NetName == 'DDR_A11' && A.fromTo('U200-G4', 'U700-R7')) || (A.NetName == 'DDR_A12' && A.fromTo('U200-E4', 'U700-N7')) || (A.NetName == 'DDR_A13' && A.fromTo('U200-D4', 'U700-T3')) || (A.NetName == 'DDR_A14' && A.fromTo('U200-F4', 'U700-T7')) || (A.NetName == 'DDR_A2' && A.fromTo('U200-M3', 'U700-P3')) || (A.NetName == 'DDR_A3' && A.fromTo('U200-K3', 'U700-N2')) || (A.NetName == 'DDR_A4' && A.fromTo('U200-M4', 'U700-P8')) || (A.NetName == 'DDR_A5' && A.fromTo('U200-L1', 'U700-P2')) || (A.NetName == 'DDR_A6' && A.fromTo('U200-L4', 'U700-R8')) || (A.NetName == 'DDR_A7' && A.fromTo('U200-K4', 'U700-R2')) || (A.NetName == 'DDR_A8' && A.fromTo('U200-K1', 'U700-T8')) || (A.NetName == 'DDR_A9' && A.fromTo('U200-J4', 'U700-R3')) || (A.NetName == 'DDR_BA0' && A.fromTo('U200-L5', 'U700-M2')) || (A.NetName == 'DDR_BA1' && A.fromTo('U200-R4', 'U700-N8')) || (A.NetName == 'DDR_BA2' && A.fromTo('U200-J5', 'U700-M3')) || (A.NetName == 'DDR_CKE' && A.fromTo('U200-N3', 'U700-K9')) || (A.NetName == 'DDR_CK_N' && A.fromTo('U200-M2', 'U700-K7')) || (A.NetName == 'DDR_CK_P' && A.fromTo('U200-L2', 'U700-J7')) || (A.NetName == 'DDR_NCAS' && A.fromTo('U200-P5', 'U700-K3')) || (A.NetName == 'DDR_NCS' && A.fromTo('U200-N1', 'U700-L2')) || (A.NetName == 'DDR_NRAS' && A.fromTo('U200-P4', 'U700-J3')) || (A.NetName == 'DDR_NWE' && A.fromTo('U200-M5', 'U700-L3')) || (A.NetName == 'DDR_ODT' && A.fromTo('U200-N5', 'U700-K1'))")
+  (constraint via_count (min 0))
+  (constraint skew (max 10ps)))
+
+(rule "DDR_ACC_U701"
+  (condition "(A.NetName == 'DDR_A0' && A.fromTo('U200-N2', 'U701-N3')) || (A.NetName == 'DDR_A1' && A.fromTo('U200-K2', 'U701-P7')) || (A.NetName == 'DDR_A10' && A.fromTo('U200-F5', 'U701-L7')) || (A.NetName == 'DDR_A11' && A.fromTo('U200-G4', 'U701-R7')) || (A.NetName == 'DDR_A12' && A.fromTo('U200-E4', 'U701-N7')) || (A.NetName == 'DDR_A13' && A.fromTo('U200-D4', 'U701-T3')) || (A.NetName == 'DDR_A14' && A.fromTo('U200-F4', 'U701-T7')) || (A.NetName == 'DDR_A2' && A.fromTo('U200-M3', 'U701-P3')) || (A.NetName == 'DDR_A3' && A.fromTo('U200-K3', 'U701-N2')) || (A.NetName == 'DDR_A4' && A.fromTo('U200-M4', 'U701-P8')) || (A.NetName == 'DDR_A5' && A.fromTo('U200-L1', 'U701-P2')) || (A.NetName == 'DDR_A6' && A.fromTo('U200-L4', 'U701-R8')) || (A.NetName == 'DDR_A7' && A.fromTo('U200-K4', 'U701-R2')) || (A.NetName == 'DDR_A8' && A.fromTo('U200-K1', 'U701-T8')) || (A.NetName == 'DDR_A9' && A.fromTo('U200-J4', 'U701-R3')) || (A.NetName == 'DDR_BA0' && A.fromTo('U200-L5', 'U701-M2')) || (A.NetName == 'DDR_BA1' && A.fromTo('U200-R4', 'U701-N8')) || (A.NetName == 'DDR_BA2' && A.fromTo('U200-J5', 'U701-M3')) || (A.NetName == 'DDR_CKE' && A.fromTo('U200-N3', 'U701-K9')) || (A.NetName == 'DDR_CK_N' && A.fromTo('U200-M2', 'U701-K7')) || (A.NetName == 'DDR_CK_P' && A.fromTo('U200-L2', 'U701-J7')) || (A.NetName == 'DDR_NCAS' && A.fromTo('U200-P5', 'U701-K3')) || (A.NetName == 'DDR_NCS' && A.fromTo('U200-N1', 'U701-L2')) || (A.NetName == 'DDR_NRAS' && A.fromTo('U200-P4', 'U701-J3')) || (A.NetName == 'DDR_NWE' && A.fromTo('U200-M5', 'U701-L3')) || (A.NetName == 'DDR_ODT' && A.fromTo('U200-N5', 'U701-K1'))")
+  (constraint length (min 0mm))
+  (constraint skew (max 10ps)))
+
+(rule "DDR_BYTE0"
+  (condition "(A.NetName == 'DDR_DM0' && A.fromTo('U200-A1', 'U700-D3')) || (A.NetName == 'DDR_DQ0' && A.fromTo('U200-C3', 'U700-A3')) || (A.NetName == 'DDR_DQ1' && A.fromTo('U200-B3', 'U700-C3')) || (A.NetName == 'DDR_DQ2' && A.fromTo('U200-A2', 'U700-C2')) || (A.NetName == 'DDR_DQ3' && A.fromTo('U200-A4', 'U700-A2')) || (A.NetName == 'DDR_DQ4' && A.fromTo('U200-D3', 'U700-B8')) || (A.NetName == 'DDR_DQ5' && A.fromTo('U200-D1', 'U700-D7')) || (A.NetName == 'DDR_DQ6' && A.fromTo('U200-C1', 'U700-A7')) || (A.NetName == 'DDR_DQ7' && A.fromTo('U200-E1', 'U700-C8')) || (A.NetName == 'DDR_DQS0_N' && A.fromTo('U200-B2', 'U700-B7')) || (A.NetName == 'DDR_DQS0_P' && A.fromTo('U200-C2', 'U700-C7'))")
+  (constraint length (min 0mm))
+  (constraint skew (max 10ps)))
+
+(rule "DDR_BYTE1"
+  (condition "(A.NetName == 'DDR_DM1' && A.fromTo('U200-F1', 'U700-E7')) || (A.NetName == 'DDR_DQ10' && A.fromTo('U200-G3', 'U700-G2')) || (A.NetName == 'DDR_DQ11' && A.fromTo('U200-H3', 'U700-H7')) || (A.NetName == 'DDR_DQ12' && A.fromTo('U200-J3', 'U700-F7')) || (A.NetName == 'DDR_DQ13' && A.fromTo('U200-H2', 'U700-H8')) || (A.NetName == 'DDR_DQ14' && A.fromTo('U200-H1', 'U700-F2')) || (A.NetName == 'DDR_DQ15' && A.fromTo('U200-J1', 'U700-F8')) || (A.NetName == 'DDR_DQ8' && A.fromTo('U200-E2', 'U700-H3')) || (A.NetName == 'DDR_DQ9' && A.fromTo('U200-E3', 'U700-E3')) || (A.NetName == 'DDR_DQS1_N' && A.fromTo('U200-F2', 'U700-G3')) || (A.NetName == 'DDR_DQS1_P' && A.fromTo('U200-G2', 'U700-F3'))")
+  (constraint length (min 0mm))
+  (constraint skew (max 10ps)))
+
+(rule "DDR_BYTE2"
+  (condition "(A.NetName == 'DDR_DM2' && A.fromTo('U200-T1', 'U701-E7')) || (A.NetName == 'DDR_DQ16' && A.fromTo('U200-P1', 'U701-E3')) || (A.NetName == 'DDR_DQ17' && A.fromTo('U200-P3', 'U701-H3')) || (A.NetName == 'DDR_DQ18' && A.fromTo('U200-R3', 'U701-G2')) || (A.NetName == 'DDR_DQ19' && A.fromTo('U200-R1', 'U701-F2')) || (A.NetName == 'DDR_DQ20' && A.fromTo('U200-T4', 'U701-F7')) || (A.NetName == 'DDR_DQ21' && A.fromTo('U200-U4', 'U701-F8')) || (A.NetName == 'DDR_DQ22' && A.fromTo('U200-U2', 'U701-H8')) || (A.NetName == 'DDR_DQ23' && A.fromTo('U200-U3', 'U701-H7')) || (A.NetName == 'DDR_DQS2_N' && A.fromTo('U200-T2', 'U701-G3')) || (A.NetName == 'DDR_DQS2_P' && A.fromTo('U200-R2', 'U701-F3'))")
+  (constraint length (min 0mm))
+  (constraint skew (max 10ps)))
+
+(rule "DDR_BYTE3"
+  (condition "(A.NetName == 'DDR_DM3' && A.fromTo('U200-Y1', 'U701-D3')) || (A.NetName == 'DDR_DQ24' && A.fromTo('U200-V1', 'U701-A2')) || (A.NetName == 'DDR_DQ25' && A.fromTo('U200-Y3', 'U701-C8')) || (A.NetName == 'DDR_DQ26' && A.fromTo('U200-W1', 'U701-A3')) || (A.NetName == 'DDR_DQ27' && A.fromTo('U200-Y4', 'U701-B8')) || (A.NetName == 'DDR_DQ28' && A.fromTo('U200-Y2', 'U701-C3')) || (A.NetName == 'DDR_DQ29' && A.fromTo('U200-W3', 'U701-D7')) || (A.NetName == 'DDR_DQ30' && A.fromTo('U200-V2', 'U701-C2')) || (A.NetName == 'DDR_DQ31' && A.fromTo('U200-V3', 'U701-A7')) || (A.NetName == 'DDR_DQS3_N' && A.fromTo('U200-W4', 'U701-B7')) || (A.NetName == 'DDR_DQS3_P' && A.fromTo('U200-W5', 'U701-C7'))")
+  (constraint length (min 0mm))
+  (constraint skew (max 10ps)))
+
+(rule "DDR_CK_U700_pair"
+  (condition "(A.NetName == 'DDR_CK_N' && A.fromTo('U200-M2', 'U700-K7')) || (A.NetName == 'DDR_CK_P' && A.fromTo('U200-L2', 'U700-J7'))")
+  (constraint skew (max 0.1mm) (within_diff_pairs)))
+
+(rule "DDR_DQS0_U700_pair"
+  (condition "(A.NetName == 'DDR_DQS0_N' && A.fromTo('U200-B2', 'U700-B7')) || (A.NetName == 'DDR_DQS0_P' && A.fromTo('U200-C2', 'U700-C7'))")
+  (constraint skew (max 0.1mm) (within_diff_pairs)))
+
+(rule "DDR_DQS1_U700_pair"
+  (condition "(A.NetName == 'DDR_DQS1_N' && A.fromTo('U200-F2', 'U700-G3')) || (A.NetName == 'DDR_DQS1_P' && A.fromTo('U200-G2', 'U700-F3'))")
+  (constraint skew (max 0.1mm) (within_diff_pairs)))
+
+(rule "DDR_DQS2_U701_pair"
+  (condition "(A.NetName == 'DDR_DQS2_N' && A.fromTo('U200-T2', 'U701-G3')) || (A.NetName == 'DDR_DQS2_P' && A.fromTo('U200-R2', 'U701-F3'))")
+  (constraint skew (max 0.1mm) (within_diff_pairs)))
+
+(rule "DDR_DQS3_U701_pair"
+  (condition "(A.NetName == 'DDR_DQS3_N' && A.fromTo('U200-W4', 'U701-B7')) || (A.NetName == 'DDR_DQS3_P' && A.fromTo('U200-W5', 'U701-C7'))")
+  (constraint skew (max 0.1mm) (within_diff_pairs)))

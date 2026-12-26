@@ -1,0 +1,74 @@
+{
+  "version": 1,
+  "window": {
+    "x": 1,
+    "y": 32,
+    "width": 1020,
+    "height": 694,
+    "maximized": false
+  },
+  "splitter": [
+    251,
+    764
+  ],
+  "left_splitter": [
+    101,
+    142,
+    166,
+    95,
+    101
+  ],
+  "sections": {
+    "Properties": {
+      "open": true,
+      "size": null
+    },
+    "Import scope": {
+      "open": true,
+      "size": null
+    },
+    "Nets": {
+      "open": true,
+      "size": null
+    },
+    "Net classes (lines)": {
+      "open": true,
+      "size": null
+    },
+    "Numbers": {
+      "open": true,
+      "size": null
+    }
+  },
+  "folded": {
+    "scope": [],
+    "nets": [],
+    "layers": []
+  },
+  "layers_panel_open": true,
+  "top_tab": 0,
+  "claude_edits": true,
+  "filters": {
+    "scope": "",
+    "nets": ""
+  },
+  "copper": true,
+  "lines": true,
+  "pad_text": true,
+  "pad_colors": "net",
+  "view_box": [
+    102.682,
+    92.924,
+    127.302,
+    113.053
+  ],
+  "selected": [
+    "DDR_A13",
+    "DDR_A2",
+    "DDR_A7",
+    "DDR_BA1",
+    "DDR_BA2",
+    "DDR_NCS",
+    "DDR_ODT"
+  ]
+}
